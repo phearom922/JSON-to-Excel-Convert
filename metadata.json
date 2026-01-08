@@ -1,0 +1,5 @@
+{
+  "name": "JSON to Scene Excel Converter",
+  "description": "A professional tool for converting scene JSON data into formatted Excel spreadsheets, specifically designed for production workflows.",
+  "requestFramePermissions": []
+}
